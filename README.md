@@ -15,7 +15,7 @@
 ### 🚀 Experience
 
 **Technical Support** – Government House of Santa Fe 🇦🇷  
-📆 July 2023 – Jan 2025  
+📆 July 2023 – Jan 2026  
 🔧 Handled OS installations, network setup, and client support in high-demand environments.
 
 ---
